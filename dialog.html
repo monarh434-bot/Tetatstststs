@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover"
+  />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>Diamond Ledger — Диалог</title>
+  <link rel="stylesheet" href="dialog.css" />
+</head>
+<body>
+  <div class="dialog-app">
+    <header class="dialog-topbar">
+      <button class="circle-btn" id="backBtn" aria-label="Назад">‹</button>
+
+      <div class="user-box">
+        <div class="user-name" id="dialogUserName">Пользователь</div>
+        <div class="user-subtitle" id="dialogUserSubtitle"></div>
+      </div>
+
+      <div class="top-avatar" id="topAvatar"></div>
+    </header>
+
+    <main class="messages-area" id="messagesArea"></main>
+
+    <div class="upload-progress-wrap" id="uploadProgressWrap">
+      <span class="upload-progress-text" id="uploadProgressText">Загрузка фото...</span>
+      <div class="upload-progress">
+        <div class="upload-progress-bar" id="uploadProgressBar"></div>
+      </div>
+    </div>
+
+    <form class="composer" id="composerForm">
+      <label class="attach-btn" id="attachBtn" for="photoInput">📎</label>
+      <input type="file" id="photoInput" accept="image/*" hidden />
+
+      <input type="text" id="messageInput" placeholder="Сообщение" autocomplete="off" />
+
+      <button type="button" class="voice-btn" id="voiceBtn" aria-label="Голосовое">🎙️</button>
+      <button type="submit" class="send-btn" id="sendBtn">➤</button>
+    </form>
+
+    <div class="toast" id="toast"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="supabase-config.js"></script>
+  <script src="common.js"></script>
+  <script src="dialog.js"></script>
+</body>
+</html>

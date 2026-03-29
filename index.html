@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover"
+  />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>Diamond Ledger — Регистрация</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <main class="register-screen">
+      <div class="logo-wrap">
+        <div class="logo-circle">
+          <img src="logo.png" alt="Diamond Ledger Logo" class="logo-img" />
+        </div>
+      </div>
+
+      <section class="brand-block">
+        <h1>Diamond Ledger</h1>
+        <p>Регистрация в защищённом мессенджере</p>
+      </section>
+
+      <section class="form-card">
+        <h2>Создать аккаунт</h2>
+
+        <form id="registerForm">
+          <label class="input-label">
+            <span>Имя пользователя</span>
+            <input type="text" id="username" placeholder="Например: skaer" autocomplete="username" required />
+          </label>
+
+          <label class="input-label">
+            <span>Email</span>
+            <input type="email" id="email" placeholder="Введите email" autocomplete="email" required />
+          </label>
+
+          <label class="input-label">
+            <span>Пароль</span>
+            <input type="password" id="password" placeholder="Введите пароль" autocomplete="new-password" required />
+          </label>
+
+          <label class="input-label">
+            <span>Повтор пароля</span>
+            <input type="password" id="repeatPassword" placeholder="Повторите пароль" autocomplete="new-password" required />
+          </label>
+
+          <button type="submit" class="main-btn" id="registerBtn">Зарегистрироваться</button>
+        </form>
+
+        <button type="button" class="secondary-btn" id="goLoginBtn">Уже есть аккаунт? Войти</button>
+        <p class="status-text" id="statusText"></p>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="supabase-config.js"></script>
+  <script src="common.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover"
+  />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>Diamond Ledger — Чаты</title>
+  <link rel="stylesheet" href="chats.css" />
+</head>
+<body>
+  <div class="chat-app">
+    <header class="topbar">
+      <div class="brand-side">
+        <div class="brand-logo">
+          <img src="logo.png" alt="Diamond Ledger" />
+        </div>
+        <div class="brand-text">
+          <h1>Diamond Ledger</h1>
+          <p id="helloText">Secure messenger</p>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <button class="icon-btn plus-btn" id="createChatBtn" aria-label="Создать чат">+</button>
+      </div>
+    </header>
+
+    <section class="search-row">
+      <div class="search-box">
+        <span class="search-icon">⌕</span>
+        <input type="text" id="searchInput" placeholder="Поиск пользователя по имени" />
+      </div>
+    </section>
+
+    <main class="chat-list">
+      <section class="section-title">Чаты</section>
+
+      <div id="searchResults" class="results-wrap hidden"></div>
+      <div id="chatList" class="dialogs-wrap"></div>
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="nav-item" id="profileTab">
+        <span class="nav-emoji">👤</span>
+        <span>Профиль</span>
+      </button>
+      <button class="nav-item active" id="messagesTab">
+        <span class="nav-emoji">✉️</span>
+        <span>Сообщения</span>
+      </button>
+      <button class="nav-item" id="newsTab">
+        <span class="nav-emoji">📰</span>
+        <span>Новости</span>
+      </button>
+    </nav>
+
+    <div class="toast" id="toast"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="supabase-config.js"></script>
+  <script src="common.js"></script>
+  <script src="chats.js"></script>
+</body>
+</html>
